@@ -1,0 +1,19 @@
+# Virtual environments
+myenv/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
